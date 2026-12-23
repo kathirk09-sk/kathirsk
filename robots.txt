@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kathirvelkumar.vercel.app/sitemap.xml
